@@ -1,0 +1,150 @@
+.logo img {
+    display: flex;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.fd {
+    color: red;
+    text-align: center;
+}
+
+.content p {
+    text-align: center;
+    color: red;
+}
+
+body {
+    background-image: url(./image/114332901.cms);
+}
+
+.btn {
+    width: 100%;
+}
+
+.search {
+    font-size: small;
+    gap: 10px;
+    top: 15px;
+    right: 20px;
+    position: fixed;
+
+}
+
+.search input {
+    width: 200px;
+
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.search input:focus {
+    outline: none;
+    border: 2px solid black;
+    box-shadow: 0 0 10px #719ECE;
+}
+
+.ok {
+    width: 103px;
+    border-radius: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.ok:hover {
+    background-color: red;
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.card-text {
+    font-size: x-large;
+}
+
+.h5 {
+    font-size: x-large;
+}
+
+.card-text {
+    color: white;
+}
+
+.sub-card p {
+    color: black;
+}
+
+.card-one-row {
+    filter: grayscale(21%);
+    color: white;
+    font-size: 20px;
+    padding: 75px 100px 50px 100px;
+}
+
+.card-img-col {
+    width: 100%;
+}
+
+.card-one-text {
+    width: 70%;
+    display: flex;
+    justify-self: end;
+    margin: auto;
+}
+
+.footer-btnn {
+    border-radius: 20px;
+}
+
+.card-one:hover {
+
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.card-one {
+    height: 50%;
+}
+
+#tobi img {
+    padding: 50px 50px 50px 50px;
+}
+
