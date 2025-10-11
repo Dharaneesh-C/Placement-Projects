@@ -1,0 +1,145 @@
+.navbar-alignment {
+  position: sticky !important;
+  top: 0px !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 1030 !important;
+  background-color: white;
+}
+
+
+#volunteer-card {
+  background: linear-gradient(to right, #fd4a1b, #ff7900);
+  border: none;
+}
+
+.hover-effect-card {
+  background-color: #f0f2f5;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.hover-effect-card:hover {
+  background: linear-gradient(to right, #fd4a1b, #ff7900);
+  color: white;
+  transform: translateY(-5px);
+}
+
+
+.hover-effect-card:hover .card-icon {
+  color: white !important;
+}
+
+.card-icon {
+  font-size: 4.5rem;
+  margin-bottom: 2rem;
+}
+
+.progress-container {
+  position: relative;
+  margin-top: 40px;
+}
+
+.progress {
+  height: 8px;
+  background-color: #e5e5e5;
+  border-radius: 50px;
+  overflow: visible;
+}
+
+.progress-bar {
+  background-color: #ff6600;
+  border-radius: 50px;
+  position: relative;
+}
+
+.progress-circle {
+  position: absolute;
+  top: -19px;
+  right: 17%;
+  transform: translateX(50%);
+  background-color: #ff6600;
+  color: white;
+  font-weight: 600;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.fund-info {
+  display: flex;
+  justify-content: space-between;
+  color: #7b7b7b;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.crd {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+
+}
+
+.crd:hover {
+  text-decoration-line: underline;
+}
+
+.read {
+  text-decoration: none;
+  color: #e05e0d;
+}
+.carousel-item img{
+
+position: relative; 
+  display: inline-block;
+}
+.carousel-item::before {
+    content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1; 
+}
+.carousel-caption{
+  position: absolute;
+  color: white;
+  z-index: 2;
+}
+.image-container{
+ position: relative; 
+  display: inline-block;
+}
+.image-container::before {
+    content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1; 
+}
+.con{
+  position:relative;
+  color: white;
+  z-index: 2;
+}
+.son{
+  position:relative;
+  z-index: 2;
+}
+.son img{
+  width:85%;
+  height:auto;
+  padding: 10px;
+}
