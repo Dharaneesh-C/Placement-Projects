@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Travel Web</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="./style.css">
+        <link
+            href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+            rel="stylesheet" />
+    </head>
+    <body class="moo">
+        <!-- NavBar -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="./image/navbar0-removebg-preview.png"
+                        alt="Bootstrap" width="50" height="50">
+                </a>
+                <a class="navbar-brand" href="#">Travelo</a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse"
+                    id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="./Destination.html">Destination</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item"
+                                        href="#">Destination Details</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">Elements</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Blogs
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item"
+                                        href="#">Blog</a></li>
+                                <li><a class="dropdown-item" href="#">Single
+                                        Blog</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <div
+                            class="topbar bg-light py-2 text-center text-md-end">
+                            <div
+                                class="container d-flex flex-column mb-lg-0 flex-md-row justify-content-between align-items-center">
+                                <div><i class="bi bi-telephone"></i> +91
+                                    8300-894-4891</div>
+                                <a href="#" class="text-dark mx-2"><i
+                                        class="bi bi-pinterest"></i></a>
+                                <a href="#" class="text-dark mx-2"><i
+                                        class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-dark mx-2"><i
+                                        class="bi bi-twitter"></i></a>
+                                <a href="#" class="text-dark mx-2"><i
+                                        class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-success"
+                            type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Carousel -->
+        <div id="carouselExampleSlidesOnly" class="carousel slide"
+            data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./image/contact01.jpg"
+                        class="d-block w-100 header-carousel-img" alt="..."
+                        style="height: 90vh;">
+                    <div class="carousel-caption d-md-block caro">
+                        <h1 class="fst-italic">Contact Us</h1>
+                        <p>Some representative placeholder content for the first
+                            slide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Map -->
+        <div class="container mt-4 w-50">
+            <div class="ratio ratio-16x9">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.902171847763!2d78.04130907576452!3d27.17514477638359!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974775f1f6c2e6f%3A0x1c8c3e3e3e3e3e3e!2sTaj%20Mahal!5e0!3m2!1sen!2sin!4v1697031234567!5m2!1sen!2sin"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <!-- Contact us -->
+        <div class=" d-flex justify-content-center mt-4 ">
+            <div class=" ">
+                <div class="row">
+                    <div class="col-sm ">
+                        <div class="mb-3">
+                            <label for="exampleFormControlTextarea1"
+                                class="form-label"><h1>Get in Touch</h1></label>
+                            <textarea class="form-control"
+                                placeholder="Enter Message"
+                                id="exampleFormControlTextarea1"
+                                rows="3"></textarea>
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <input type="text" class="form-control"
+                                    placeholder="First name"
+                                    aria-label="First name">
+                            </div>
+                            <div class="col">
+                                <input type="text" class="form-control"
+                                    placeholder="Last name"
+                                    aria-label="Last name">
+                            </div>
+                        </div>
+                        <div class="mb-3 mt-2">
+                            <input type="email" class="form-control"
+                                id="exampleFormControlInput1"
+                                placeholder="name@example.com">
+                        </div>
+                        <div class="d-grid d-md-block">
+                            <button class="btn btn-primary"
+                                type="button">Button</button>
+                        </div>
+                    </div>
+                    <div class="col-sm">
+                        <div class="row">
+                            <div class="col-8 col-sm text-light">
+                                <i class="bi bi-house-door"><p>Buttonwood,
+                                        California.</p>
+                                    <p>Rosemead, CA 91770</p></i>
+                                <i class="bi bi-phone"><p>+91 8300-894-4891</p>
+                                    <p>Mon to Fri 9am to 6pm</p></i>
+                                <i
+                                    class="bi bi-envelope-at"><p>support@colorlib.com</p>
+                                    <p>Send us your query anytime!</p></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="footer bg-dark text-light py-5 mt-4">
+            <div class="container">
+                <div class="row gy-4">
+                    <!-- Logo and Info -->
+                    <div class="col-md-3">
+                        <div class="logo mb-3">
+                            <img
+                                src="./image/compus.png"
+                                alt="Dento Logo"
+                                width="80">
+                            <h3 class="mt-2"></h3>
+                        </div>
+                        <p>
+                            5th flora, 700/D kings road, green
+                            lane New York-1782
+                            +10 367 826 2567
+                            contact@carpenter.com
+                        </p>
+                        <p><a href="#" class=" mx-2"><i
+                                    class="bi bi-pinterest"></i></a>
+                            <a href="#" class=" mx-2"><i
+                                    class="bi bi-facebook"></i></a>
+                            <a href="#" class=" mx-2"><i
+                                    class="bi bi-twitter"></i></a>
+                            <a href="#" class=" mx-2"><i
+                                    class="bi bi-linkedin"></i></a></p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-md-3">
+                        <h4>Company</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="#"
+                                    class="text-light text-decoration-none">About
+                                    Us</a></li>
+                            <li><a href="#"
+                                    class="text-light text-decoration-none">Pricing</a></li>
+                            <li><a href="#"
+                                    class="text-light text-decoration-none">Gallery
+                                </a></li>
+                            <li><a href="#"
+                                    class="text-light text-decoration-none">Contact
+                                    Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Opening Hours -->
+                    <div class="col-md-3">
+                        <h4>Popular Destination</h4>
+                        <p>Indonesia</p>
+                        <p>India</p>
+                        <p>Italy</p>
+                        <p>Franch</p>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="col-md-3">
+                        <h4>Instagram</h4>
+                        <div class="row row-cols-1 row-cols-md-3 g-4">
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j01.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j02.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j03.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j04.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j05.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="./image/j06.webp"
+                                        class="card-img-top" alt="...">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
